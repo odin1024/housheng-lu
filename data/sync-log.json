@@ -1,9 +1,15 @@
 {
-  "lastSync": "2026-11-30T18:13:55.648Z",
-  "upstreamHash": "5611283dc9421f2b8510399554d78519a6b10bc1",
+  "lastSync": "2026-12-09T19:53:49.302Z",
+  "upstreamHash": "2e42ee1ff7cc41a76794dea07e78f6efb6226cc4",
   "upstreamUrl": "https://github.com/eternity4719/HowToLiveBetter.git",
   "upstreamTag": "main",
   "syncHistory": [
+    {
+      "date": "2026-12-09T19:53:49.302Z",
+      "hash": "2e42ee1ff7cc41a76794dea07e78f6efb6226cc4",
+      "change": "updated",
+      "status": "success"
+    },
     {
       "date": "2026-11-30T18:13:55.648Z",
       "hash": "5611283dc9421f2b8510399554d78519a6b10bc1",
